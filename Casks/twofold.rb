@@ -7,7 +7,7 @@ cask "twofold" do
   desc "Two-way folder and drive mirroring with a small settings app (Unison inside)"
   homepage "https://github.com/sethhorsley/twofold"
 
-  depends_on macos: ">= :big_sur"
+  depends_on macos: :big_sur
 
   app "Twofold.app"
   binary "#{appdir}/Twofold.app/Contents/MacOS/twofold"
