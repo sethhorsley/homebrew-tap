@@ -11,13 +11,11 @@ cask "macknows" do
 
   app "MacKnows.app"
 
-  # Ad-hoc signed, not notarized: drop the download quarantine so Gatekeeper lets it open.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/MacKnows.app"]
-  end
-
   caveats <<~EOS
     MacKnows reads ~/Library/IntelligencePlatform and ~/Library/Biome, which macOS protects.
     Add it in System Settings > Privacy & Security > Full Disk Access, then open it.
+
+    MacKnows is not notarized yet. If macOS refuses to open it, run:
+      xattr -dr com.apple.quarantine #{appdir}/MacKnows.app
   EOS
 end
