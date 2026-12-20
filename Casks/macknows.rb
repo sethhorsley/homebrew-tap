@@ -1,6 +1,6 @@
 cask "macknows" do
-  version "0.1.1"
-  sha256 "2ef857fbe30c7002a8a28d0509c69103253085014469fb9921104b564e5d4b09"
+  version "0.1.2"
+  sha256 "09888b1534d2c4eb820415f612801c05b49879da8806b9012aa3e2edc91385b2"
 
   url "https://github.com/sethhorsley/macknows/releases/download/v#{version}/MacKnows-#{version}.zip"
   name "MacKnows"
