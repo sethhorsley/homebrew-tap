@@ -1,6 +1,6 @@
 cask "twofold" do
-  version "0.1.0"
-  sha256 "2d74b2f48963d09b403cca1d9fb0a939918b76eeb5fa6a6dba9f9b0e8162f2e8"
+  version "0.1.1"
+  sha256 "56d3525ac5db261b72e305d645effeea98a209aad07e72fed262c35c5d1626ce"
 
   url "https://github.com/sethhorsley/twofold/releases/download/v#{version}/Twofold-#{version}.zip"
   name "Twofold"
@@ -21,8 +21,7 @@ cask "twofold" do
       ]
 
   caveats <<~EOS
-    Twofold isn't notarized yet: the first time you open it, go to
-    System Settings > Privacy & Security and click Open Anyway.
-    Then add a pair of folders, Save, and click Turn on.
+    Open Twofold, add a pair of folders, Save, and click Turn on.
+    If macOS asks whether Twofold can access removable volumes, allow it.
   EOS
 end
