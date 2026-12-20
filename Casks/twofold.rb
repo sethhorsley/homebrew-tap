@@ -1,6 +1,6 @@
 cask "twofold" do
-  version "0.1.4"
-  sha256 "82384c5a9d897a0b45a9664c1675d724c00c84d3587d4b07643b8bebedf794f1"
+  version "0.1.5"
+  sha256 "1ee16c816bc619493414f22109a347e9d5735552e7415adabc96545b4a8a8f54"
 
   url "https://github.com/sethhorsley/twofold/releases/download/v#{version}/Twofold-#{version}.zip"
   name "Twofold"
