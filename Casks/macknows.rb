@@ -1,6 +1,6 @@
 cask "macknows" do
-  version "0.1.0"
-  sha256 "02d6644780da6241c4f2307a1316faf033de60ba914b96a2a712edf6e9faa88f"
+  version "0.1.1"
+  sha256 "2ef857fbe30c7002a8a28d0509c69103253085014469fb9921104b564e5d4b09"
 
   url "https://github.com/sethhorsley/macknows/releases/download/v#{version}/MacKnows-#{version}.zip"
   name "MacKnows"
@@ -14,8 +14,5 @@ cask "macknows" do
   caveats <<~EOS
     MacKnows reads ~/Library/IntelligencePlatform and ~/Library/Biome, which macOS protects.
     Add it in System Settings > Privacy & Security > Full Disk Access, then open it.
-
-    MacKnows is not notarized yet. If macOS refuses to open it, run:
-      xattr -dr com.apple.quarantine #{appdir}/MacKnows.app
   EOS
 end
