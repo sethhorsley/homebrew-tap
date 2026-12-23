@@ -19,7 +19,7 @@ when the app is uninstalled.
 ## ClockBar
 
 A menu bar clock with a configurable date and time format and other time zones
-when you click it. Requires Apple Silicon and macOS Sonoma (14) or later.
+when you click it. Requires macOS Sonoma (14) or later.
 
 ```sh
 brew install --cask sethhorsley/tap/clockbar

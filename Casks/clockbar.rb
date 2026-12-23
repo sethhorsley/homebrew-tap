@@ -7,14 +7,13 @@ cask "clockbar" do
   desc "Menu bar clock with a configurable format and time zones"
   homepage "https://github.com/sethhorsley/clockbar"
 
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "ClockBar.app"
 
-  uninstall quit: "local.clockbar"
+  uninstall quit: "com.mrseth.clockbar"
 
-  zap trash: "~/Library/Preferences/local.clockbar.plist"
+  zap trash: "~/Library/Containers/com.mrseth.clockbar"
 
   caveats <<~EOS
     ClockBar is not notarized by Apple, so macOS blocks it the first time you open it.
