@@ -1,6 +1,6 @@
 cask "clockbar" do
-  version "0.2.0"
-  sha256 "f27151a4bb86c2196947ea5735640ad69e346e92a4c795a8fbc0d32e117af1c8"
+  version "1.0"
+  sha256 "6d035035b244a26159ca91b0a677b43a9d1ca982ae7c9b0d6b639560298df39d"
 
   url "https://github.com/sethhorsley/clockbar/releases/download/v#{version}/ClockBar.zip"
   name "ClockBar"
@@ -14,9 +14,4 @@ cask "clockbar" do
   uninstall quit: "com.mrseth.clockbar"
 
   zap trash: "~/Library/Containers/com.mrseth.clockbar"
-
-  caveats <<~EOS
-    ClockBar is not notarized by Apple, so macOS blocks it the first time you open it.
-    Open it once, then go to System Settings > Privacy & Security and click "Open Anyway".
-  EOS
 end
